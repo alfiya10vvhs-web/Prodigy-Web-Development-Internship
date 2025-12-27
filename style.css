@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: lch(95.85% 3.15 277.68);
+    color: hwb(190 2% 73%);
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: hwb(17 2% 67%);
+    z-index: 1000;
+}
+
+nav {
+    max-width: 1100px;
+    margin: auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: hsl(309, 41%, 97%);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #e5e7eb;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #60a5fa;
+}
+
+/* Sections */
+section {
+    padding: 100px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Home */
+#home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(to right, #d588dc, #1e40af);
+}
+
+.home-content h1 {
+    font-size: 40px;
+}
+
+.home-content h3 {
+    margin: 10px 0;
+    color: #dbeafe;
+}
+
+.home-content p {
+    max-width: 600px;
+    margin: 15px auto;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #020617;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* About */
+.about-info {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+/* Skills */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.skills-container span {
+    background: #d1dbec;
+    padding: 8px 14px;
+    border-radius: 20px;
+}
+
+/* Projects */
+.project-card {
+    background: hsl(218, 49%, 89%);
+    padding: 20px;
+    border-radius: 10px;
+    margin: 15px 0;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Contact */
+#contact p {
+    margin: 8px 0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #020617;
+    margin-top: 30px;
+}
